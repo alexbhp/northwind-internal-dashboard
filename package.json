@@ -1,0 +1,22 @@
+{
+  "name": "northwind-internal-dashboard",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Internal operations dashboard for the Northwind fulfilment and support teams.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "lodash": "4.17.20",
+    "next": "13.4.7",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}
